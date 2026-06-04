@@ -1,0 +1,1334 @@
+(*CacheID: 234*)
+(* Internal cache information:
+NotebookFileLineBreakTest
+NotebookFileLineBreakTest
+NotebookDataPosition[         0,          0]
+NotebookDataLength[     53897,       1333]
+NotebookOptionsPosition[     50983,       1276]
+NotebookOutlinePosition[     51399,       1293]
+CellTagsIndexPosition[     51356,       1290]
+WindowFrame->Normal*)
+
+(* Beginning of Notebook Content *)
+Notebook[{
+
+Cell[CellGroupData[{
+Cell["Viability Space Figures for Randy", "Title",
+ CellChangeTimes->{{3.979048976928569*^9, 
+  3.9790489831173506`*^9}},ExpressionUUID->"270a4c9b-3f3d-4e46-8876-\
+939c4719806a"],
+
+Cell[CellGroupData[{
+
+Cell["All Other Manifolds ", "Section",
+ CellChangeTimes->{{3.9791200503583684`*^9, 
+  3.9791200542244225`*^9}},ExpressionUUID->"66e1cd32-d66e-40c6-a1da-\
+3de22a03a838"],
+
+Cell["\<\
+These are all the elements I have figures for already compiled into one file.\
+\>", "Text",
+ CellChangeTimes->{{3.9791200615303545`*^9, 
+  3.9791200926666193`*^9}},ExpressionUUID->"6f0e2854-f6f1-4641-9080-\
+6190a42bbee8"],
+
+Cell[BoxData[
+ RowBox[{
+  RowBox[{"currentdecomp", "=", 
+   RowBox[{
+   "Import", 
+    "[", "\"\</Users/rdbeer/Desktop/Connor Figure/From \
+Connor/currentdecomp.mx\>\"", "]"}]}], ";"}]], "Input",
+ CellChangeTimes->{{3.979120118987401*^9, 3.979120119903096*^9}, {
+   3.979130325308441*^9, 3.979130327385646*^9}, 3.979130361415992*^9, {
+   3.979199024809239*^9, 3.979199048115444*^9}, {3.979201395908252*^9, 
+   3.979201402556031*^9}},
+ CellLabel->"In[1]:=",ExpressionUUID->"4de25227-cfbe-4640-a2eb-9fbe906a8197"],
+
+Cell[BoxData[
+ RowBox[{"Show", "[", 
+  RowBox[{"currentdecomp", ",", 
+   RowBox[{"LabelStyle", "->", 
+    RowBox[{"Directive", "[", 
+     RowBox[{"Black", ",", " ", "14"}], "]"}]}], ",", 
+   RowBox[{"ImagePadding", "->", "50"}], ",", "\[IndentingNewLine]", 
+   RowBox[{"ViewAngle", "\[Rule]", 
+    RowBox[{"Hold", "[", 
+     RowBox[{"NCache", "[", 
+      RowBox[{"Automatic", ",", "0.39580598753323554`"}], "]"}], "]"}]}], ",", 
+   RowBox[{"ViewCenter", "\[Rule]", 
+    RowBox[{"{", 
+     RowBox[{
+      RowBox[{"{", 
+       RowBox[{"0.5`", ",", "0.5`", ",", "0.5`"}], "}"}], ",", 
+      RowBox[{"{", 
+       RowBox[{"0.5`", ",", "0.5`"}], "}"}]}], "}"}]}], ",", 
+   RowBox[{"ViewMatrix", "\[Rule]", 
+    RowBox[{"{", 
+     RowBox[{
+      RowBox[{"{", 
+       RowBox[{
+        RowBox[{"{", 
+         RowBox[{"0.039301095409643425`", ",", 
+          RowBox[{"-", "0.00021965188568734775`"}], ",", 
+          "0.015467060894385206`", ",", 
+          RowBox[{"-", "0.3910098424571804`"}]}], "}"}], ",", 
+        RowBox[{"{", 
+         RowBox[{"0.006708774459476178`", ",", "0.04889490221753824`", ",", 
+          RowBox[{"-", "0.004083992916775405`"}], ",", 
+          RowBox[{"-", "0.5563147851535291`"}]}], "}"}], ",", 
+        RowBox[{"{", 
+         RowBox[{"0.030214534931134823`", ",", 
+          RowBox[{"-", "0.010570816734636494`"}], ",", 
+          RowBox[{"-", "0.019211741960194765`"}], ",", 
+          "3.1501047055803353`"}], "}"}], ",", 
+        RowBox[{"{", 
+         RowBox[{"0.`", ",", "0.`", ",", "0.`", ",", "1.`"}], "}"}]}], "}"}], 
+      ",", 
+      RowBox[{"{", 
+       RowBox[{
+        RowBox[{"{", 
+         RowBox[{"2.4934200529591584`", ",", "0.`", ",", "0.5`", ",", "0.`"}],
+          "}"}], ",", 
+        RowBox[{"{", 
+         RowBox[{"0.`", ",", "2.4934200529591584`", ",", "0.5`", ",", "0.`"}],
+          "}"}], ",", 
+        RowBox[{"{", 
+         RowBox[{"0.`", ",", "0.`", ",", "2.6130861923412114`", ",", 
+          RowBox[{"-", "6.675796784460311`"}]}], "}"}], ",", 
+        RowBox[{"{", 
+         RowBox[{"0.`", ",", "0.`", ",", "1.`", ",", "0.`"}], "}"}]}], 
+       "}"}]}], "}"}]}], ",", 
+   RowBox[{"ViewPoint", "\[Rule]", 
+    RowBox[{"{", 
+     RowBox[{
+      RowBox[{"-", "2.0213323160319527`"}], ",", "0.7071806175826378`", ",", 
+      "2.5717914461091778`"}], "}"}]}], ",", 
+   RowBox[{"ViewProjection", "\[Rule]", "\"\<\\\"Perspective\\\"\>\""}], ",", 
+   RowBox[{"ViewRange", "\[Rule]", 
+    RowBox[{"Hold", "[", 
+     RowBox[{"NCache", "[", 
+      RowBox[{"All", ",", 
+       RowBox[{"{", 
+        RowBox[{"88.06533319925981`", ",", "134.78079841466092`"}], "}"}]}], 
+      "]"}], "]"}]}], ",", 
+   RowBox[{"ViewVector", "\[Rule]", 
+    RowBox[{"{", 
+     RowBox[{
+      RowBox[{"{", 
+       RowBox[{
+        RowBox[{"-", "30.401432997478732`"}], ",", "24.14154054547693`", ",", 
+        "102.8716578443671`"}], "}"}], ",", 
+      RowBox[{"{", 
+       RowBox[{
+       "10.004999999999999`", ",", "10.004999999999999`", ",", "0.`"}], 
+       "}"}]}], "}"}]}], ",", 
+   RowBox[{"ViewVertical", "\[Rule]", 
+    RowBox[{"{", 
+     RowBox[{
+      RowBox[{"-", "0.2534262655282354`"}], ",", "0.9099529591618106`", ",", 
+      "0.3282693102516235`"}], "}"}]}]}], "]"}]], "Input",
+ CellChangeTimes->{{3.97913055129079*^9, 3.979130561281307*^9}, {
+  3.9791991088980627`*^9, 3.979199210346217*^9}, {3.979234415369879*^9, 
+  3.979234416774043*^9}, {3.979302034017967*^9, 3.979302034936749*^9}, {
+  3.979373882438499*^9, 3.97937388781266*^9}, {3.9793752060979967`*^9, 
+  3.979375206633832*^9}},
+ CellLabel->"In[2]:=",ExpressionUUID->"25a6718c-303e-4463-bfb5-ee26d2d51a7b"]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell["Ordering Manifold ", "Section",
+ CellChangeTimes->{{3.979120226488838*^9, 
+  3.979120229708487*^9}},ExpressionUUID->"505bac76-530a-462c-941e-\
+09b5b85e1fd9"],
+
+Cell["\<\
+I need a figure of the ordering manifold by itself with the two viability \
+constraints it presses against. The code here needs to be replaced with your \
+box division code. \
+\>", "Text",
+ CellChangeTimes->{{3.979120236391302*^9, 3.9791202816898108`*^9}, {
+  3.9791228161246977`*^9, 3.9791228595380125`*^9}, {3.9791230571538825`*^9, 
+  3.979123067796549*^9}},ExpressionUUID->"c85942a0-5672-4d29-bbf9-\
+432e0af19a28"],
+
+Cell[BoxData[
+ RowBox[{"(*", 
+  RowBox[{
+   RowBox[{"fM1", "[", 
+    RowBox[{"M1_", ",", "M2_", ",", "x_"}], "]"}], ":=", 
+   RowBox[{
+    RowBox[{
+     RowBox[{"0.04", "*", 
+      FractionBox[
+       SuperscriptBox["M2", "3"], 
+       RowBox[{
+        SuperscriptBox["M2", "3"], "+", 
+        SuperscriptBox["4", "3"]}]], "*", 
+      FractionBox["10", 
+       RowBox[{"0.2", "+", 
+        SuperscriptBox["\[ExponentialE]", 
+         RowBox[{
+          RowBox[{
+           RowBox[{"-", "0.4"}], "*", "x"}], "-", "0.22"}]]}]]}], "-", 
+     RowBox[{"0.05", "*", "M1", "\[IndentingNewLine]", 
+      RowBox[{"fM2", "[", 
+       RowBox[{"M1_", ",", "M2_", ",", "x_"}], "]"}]}]}], ":=", 
+    RowBox[{
+     RowBox[{
+      RowBox[{"0.04", "*", 
+       FractionBox[
+        SuperscriptBox["M1", "3"], 
+        RowBox[{
+         SuperscriptBox["M1", "3"], "+", 
+         SuperscriptBox["4", "3"]}]], "*", 
+       FractionBox["10", 
+        RowBox[{"0.2", "+", 
+         SuperscriptBox["\[ExponentialE]", 
+          RowBox[{
+           RowBox[{"0.4", "*", "x"}], "-", "0.22"}]]}]]}], "-", 
+      RowBox[{"0.05", "*", "M2", "\[IndentingNewLine]", 
+       RowBox[{"fx", "[", 
+        RowBox[{"M1_", ",", "M2_", ",", "x_"}], "]"}]}]}], ":=", 
+     RowBox[{"2", "*", 
+      RowBox[{"(", 
+       RowBox[{
+        FractionBox[
+         SuperscriptBox["0.5", "20"], 
+         RowBox[{
+          SuperscriptBox["0.5", "20"], "+", 
+          SuperscriptBox[
+           RowBox[{"(", 
+            FractionBox[
+             RowBox[{
+              FractionBox[
+               RowBox[{"M1", "-", "M2"}], 
+               RowBox[{"M1", "+", "M2"}]], "+", "1"}], "2"], ")"}], "20"]}]], 
+        "-", "0.5"}], ")"}]}]}]}]}], "*)"}]], "Input",
+ CellChangeTimes->{{3.9604005743686523`*^9, 3.960400769886309*^9}, {
+   3.9604008714335785`*^9, 3.9604009080770297`*^9}, 
+   3.979202417610154*^9},ExpressionUUID->"80af12c1-bb27-42c8-bfb8-\
+def8471c23ef"],
+
+Cell[BoxData[
+ RowBox[{"(*", 
+  RowBox[{
+   RowBox[{"PFT", "=", 
+    RowBox[{"ParametricNDSolve", "[", 
+     RowBox[{
+      RowBox[{"{", 
+       RowBox[{
+        RowBox[{
+         RowBox[{
+          RowBox[{"x1", "'"}], "[", "t", "]"}], "==", 
+         RowBox[{"fM1", "[", 
+          RowBox[{
+           RowBox[{"x1", "[", "t", "]"}], ",", 
+           RowBox[{"x2", "[", "t", "]"}], ",", 
+           RowBox[{"x3", "[", "t", "]"}]}], "]"}]}], ",", 
+        RowBox[{
+         RowBox[{
+          RowBox[{"x2", "'"}], "[", "t", "]"}], "==", 
+         RowBox[{"fM2", "[", 
+          RowBox[{
+           RowBox[{"x1", "[", "t", "]"}], ",", 
+           RowBox[{"x2", "[", "t", "]"}], ",", 
+           RowBox[{"x3", "[", "t", "]"}]}], "]"}]}], ",", 
+        RowBox[{
+         RowBox[{
+          RowBox[{"x3", "'"}], "[", "t", "]"}], "==", 
+         RowBox[{"fx", "[", 
+          RowBox[{
+           RowBox[{"x1", "[", "t", "]"}], ",", 
+           RowBox[{"x2", "[", "t", "]"}], ",", 
+           RowBox[{"x3", "[", "t", "]"}]}], "]"}]}], ",", 
+        RowBox[{"WhenEvent", "[", 
+         RowBox[{
+          RowBox[{
+           RowBox[{"x1", "[", "t", "]"}], "<", "0.1"}], ",", 
+          RowBox[{"Throw", "[", "True", "]"}]}], "]"}], ",", 
+        RowBox[{"WhenEvent", "[", 
+         RowBox[{
+          RowBox[{
+           RowBox[{"x2", "[", "t", "]"}], "<", "0.1"}], ",", 
+          RowBox[{"Throw", "[", "False", "]"}]}], "]"}], ",", 
+        RowBox[{
+         RowBox[{"x1", "[", "0", "]"}], "==", "z1"}], ",", 
+        RowBox[{
+         RowBox[{"x2", "[", "0", "]"}], "==", "z2"}], ",", 
+        RowBox[{
+         RowBox[{"x3", "[", "0", "]"}], "==", "z3"}]}], "}"}], ",", 
+      RowBox[{"{", 
+       RowBox[{
+        RowBox[{"x1", "[", "t", "]"}], ",", 
+        RowBox[{"x2", "[", "t", "]"}], ",", 
+        RowBox[{"x3", "[", "t", "]"}]}], "}"}], ",", 
+      RowBox[{"{", 
+       RowBox[{"t", ",", "0", ",", "MaxT"}], "}"}], ",", 
+      RowBox[{"{", 
+       RowBox[{"z1", ",", "z2", ",", "z3", ",", "MaxT"}], "}"}]}], "]"}]}], 
+   ";"}], "*)"}]], "Input",
+ CellChangeTimes->{{3.972549489007345*^9, 3.972549553609383*^9}, {
+   3.9725495854216013`*^9, 3.972549588165099*^9}, 3.972550020406493*^9, 
+   3.97255019871175*^9, 3.9726346758770027`*^9, 3.972645843682259*^9, 
+   3.972659357956304*^9, {3.972712817654416*^9, 3.972712829060062*^9}, 
+   3.979202426688362*^9},ExpressionUUID->"eb63be7c-4463-4096-b9ce-\
+13f50cb96d9b"],
+
+Cell[BoxData[
+ RowBox[{"(*", 
+  RowBox[{
+   RowBox[{"MyOrderingM1T", "[", 
+    RowBox[{
+     RowBox[{"{", 
+      RowBox[{"z1_Real", ",", "z2_Real", ",", "z3_Real"}], "}"}], ",", 
+     "MaxT_"}], "]"}], ":=", "\[IndentingNewLine]", 
+   RowBox[{"Catch", "[", 
+    RowBox[{"Module", "[", 
+     RowBox[{
+      RowBox[{"{", "}"}], ",", 
+      RowBox[{
+       RowBox[{"If", "[", 
+        RowBox[{
+         RowBox[{
+          RowBox[{"z1", "+", "z2"}], ">=", "20"}], ",", 
+         RowBox[{"Return", "[", "False", "]"}]}], "]"}], ";", 
+       "\[IndentingNewLine]", 
+       RowBox[{
+        RowBox[{"(", 
+         RowBox[{
+          RowBox[{"x1", "[", "t", "]"}], "/.", "PFT"}], ")"}], "[", 
+        RowBox[{"z1", ",", "z2", ",", "z3", ",", "MaxT"}], "]"}], ";", 
+       "False"}]}], "]"}], "]"}]}], "*)"}]], "Input",
+ CellChangeTimes->{{3.97255021315492*^9, 3.972550230680273*^9}, {
+   3.972569612082758*^9, 3.9725696179981823`*^9}, 3.97259605106854*^9, {
+   3.972712833751741*^9, 3.972712850013328*^9}, 3.972712994130831*^9, 
+   3.979202429264028*^9},ExpressionUUID->"766d5bfc-3a7a-4099-a713-\
+7130242cabba"],
+
+Cell[BoxData[
+ RowBox[{"(*", 
+  RowBox[{
+   RowBox[{"ComputeBox", "[", 
+    RowBox[{
+     RowBox[{"{", 
+      RowBox[{
+       RowBox[{"{", 
+        RowBox[{"MinS1_", ",", "MaxS1_"}], "}"}], ",", 
+       RowBox[{"{", 
+        RowBox[{"MinS2_", ",", "MaxS2_"}], "}"}], ",", 
+       RowBox[{"{", 
+        RowBox[{"MinS3_", ",", "MaxS3_"}], "}"}]}], "}"}], ",", "PPs_", ",", 
+     "IntDur_"}], "]"}], ":=", "\[IndentingNewLine]", 
+   RowBox[{"With", "[", 
+    RowBox[{
+     RowBox[{"{", 
+      RowBox[{"\[CapitalDelta]", "=", "0.0001"}], "}"}], ",", 
+     "\[IndentingNewLine]", 
+     RowBox[{"RegionPlot3D", "[", 
+      RowBox[{
+       RowBox[{"MyOrderingM1T", "[", 
+        RowBox[{
+         RowBox[{"{", 
+          RowBox[{"s1", ",", "s2", ",", "s3"}], "}"}], ",", "IntDur"}], "]"}],
+        ",", 
+       RowBox[{"{", 
+        RowBox[{"s1", ",", "MinS1", ",", "MaxS1"}], "}"}], ",", 
+       RowBox[{"{", 
+        RowBox[{"s2", ",", "MinS2", ",", "MaxS2"}], "}"}], ",", 
+       RowBox[{"{", 
+        RowBox[{"s3", ",", "MinS3", ",", "MaxS3"}], "}"}], ",", 
+       RowBox[{"PlotStyle", "\[Rule]", 
+        RowBox[{"Directive", "[", 
+         RowBox[{"Purple", ",", 
+          RowBox[{"Opacity", "[", "0.2", "]"}]}], "]"}]}], ",", 
+       RowBox[{"BoundaryStyle", "->", "None"}], ",", 
+       RowBox[{"Mesh", "->", 
+        RowBox[{"{", 
+         RowBox[{
+          RowBox[{"{", 
+           RowBox[{
+            RowBox[{"MinS1", "+", "\[CapitalDelta]"}], ",", 
+            RowBox[{"MaxS1", "-", "\[CapitalDelta]"}]}], "}"}], ",", 
+          RowBox[{"{", 
+           RowBox[{
+            RowBox[{"MinS2", "+", "\[CapitalDelta]"}], ",", 
+            RowBox[{"MaxS2", "-", "\[CapitalDelta]"}]}], "}"}], ",", 
+          RowBox[{"{", 
+           RowBox[{
+            RowBox[{"MinS3", "+", "\[CapitalDelta]"}], ",", 
+            RowBox[{"MaxS3", "-", "\[CapitalDelta]"}]}], "}"}]}], "}"}]}], ",", 
+       RowBox[{"MeshFunctions", "->", 
+        RowBox[{"{", 
+         RowBox[{
+          RowBox[{"#1", "&"}], ",", 
+          RowBox[{"#2", "&"}], ",", 
+          RowBox[{"#3", "&"}]}], "}"}]}], ",", 
+       RowBox[{"MeshStyle", "->", "None"}], ",", 
+       RowBox[{"MeshShading", "->", 
+        RowBox[{"Table", "[", 
+         RowBox[{
+          RowBox[{"If", "[", 
+           RowBox[{
+            RowBox[{
+             RowBox[{"i", "==", "2"}], "&&", 
+             RowBox[{"j", "==", "2"}], "&&", 
+             RowBox[{"k", "==", "2"}]}], ",", "Automatic", ",", "None"}], 
+           "]"}], ",", 
+          RowBox[{"{", 
+           RowBox[{"i", ",", "3"}], "}"}], ",", 
+          RowBox[{"{", 
+           RowBox[{"j", ",", "3"}], "}"}], ",", 
+          RowBox[{"{", 
+           RowBox[{"k", ",", "3"}], "}"}]}], "]"}]}], ",", 
+       RowBox[{"PlotPoints", "->", "PPs"}]}], "]"}]}], "]"}]}], 
+  "*)"}]], "Input",
+ CellChangeTimes->{{3.97297904568937*^9, 3.97297911000867*^9}, {
+   3.972984504446705*^9, 3.972984509780964*^9}, 
+   3.9792024328034153`*^9},ExpressionUUID->"f5e291b1-1431-4d0f-a292-\
+d5a1acaa76f5"],
+
+Cell[BoxData[
+ RowBox[{"(*", 
+  RowBox[{
+   RowBox[{"OrderingMan", "=", 
+    RowBox[{"ComputeBox", "[", 
+     RowBox[{
+      RowBox[{"{", 
+       RowBox[{
+        RowBox[{"{", 
+         RowBox[{"0.1", ",", "15"}], "}"}], ",", 
+        RowBox[{"{", 
+         RowBox[{"0.1", ",", "15"}], "}"}], ",", 
+        RowBox[{"{", 
+         RowBox[{
+          RowBox[{"-", "20"}], ",", "20"}], "}"}]}], "}"}], ",", "25", ",", 
+      "200"}], "]"}]}], ";"}], "*)"}]], "Input",
+ CellChangeTimes->{{3.9791226862932415`*^9, 3.979122806824767*^9}, 
+   3.979123406067588*^9, 
+   3.979202435258278*^9},ExpressionUUID->"462c46bd-5dc8-43d4-b230-\
+b44bc9f5dfff"],
+
+Cell[BoxData[{
+ RowBox[{
+  RowBox[{"s4", " ", "=", " ", 
+   RowBox[{"M1", "-", "0.1"}]}], ";"}], "\[IndentingNewLine]", 
+ RowBox[{
+  RowBox[{"s6", "=", 
+   RowBox[{"M2", "-", "0.1"}]}], ";"}]}], "Input",
+ CellChangeTimes->{{3.9791231826214867`*^9, 3.9791231844666424`*^9}},
+ CellLabel->"In[3]:=",ExpressionUUID->"3dd10849-a6b8-4f2f-902a-a59db26b284a"],
+
+Cell[BoxData[{
+ RowBox[{
+  RowBox[{"M1constraint", "=", 
+   RowBox[{"ContourPlot3D", "[", 
+    RowBox[{
+     RowBox[{"s4", "==", "0"}], ",", 
+     RowBox[{"{", 
+      RowBox[{"M1", ",", "0", ",", "15"}], "}"}], ",", 
+     RowBox[{"{", 
+      RowBox[{"M2", ",", "0", ",", "15"}], "}"}], ",", 
+     RowBox[{"{", 
+      RowBox[{"X", ",", 
+       RowBox[{"-", "20"}], ",", "20"}], "}"}], ",", 
+     RowBox[{"MeshStyle", "->", "None"}], ",", 
+     RowBox[{"ContourStyle", "\[Rule]", 
+      RowBox[{"{", 
+       RowBox[{"Directive", "[", 
+        RowBox[{
+         RowBox[{
+          InterpretationBox[
+           TagBox[
+            DynamicModuleBox[{Typeset`open = False}, 
+             FrameBox[
+              PaneSelectorBox[{False->GridBox[{
+                 {
+                  PaneBox[GridBox[{
+                    {
+                    StyleBox[
+                    StyleBox[
+                    AdjustmentBox["\<\"[\[FilledSmallSquare]]\"\>",
+                    BoxBaselineShift->-0.25,
+                    BoxMargins->{{0, 0}, {-1, -1}}], "ResourceFunctionIcon",
+                    
+                    FontColor->RGBColor[
+                    0.8745098039215686, 0.2784313725490196, 
+                    0.03137254901960784]],
+                    ShowStringCharacters->False,
+                    FontFamily->"Source Sans Pro Black",
+                    FontSize->0.6538461538461539 Inherited,
+                    FontWeight->"Heavy",
+                    PrivateFontOptions->{"OperatorSubstitution"->False}], 
+                    StyleBox[
+                    RowBox[{
+                    StyleBox["HexToColor", "ResourceFunctionLabel"], " "}],
+                    ShowAutoStyles->False,
+                    ShowStringCharacters->False,
+                    FontSize->Rational[12, 13] Inherited,
+                    FontColor->GrayLevel[0.1]]}
+                    },
+                    GridBoxSpacings->{"Columns" -> {{0.25}}}],
+                   Alignment->Left,
+                   
+                   BaseStyle->{
+                    LineSpacing -> {0, 0}, LineBreakWithin -> False},
+                   BaselinePosition->Baseline,
+                   FrameMargins->{{3, 0}, {0, 0}}], 
+                  ItemBox[
+                   PaneBox[
+                    TogglerBox[Dynamic[Typeset`open], {True->
+                    
+                    DynamicBox[FEPrivate`FrontEndResource[
+                    "FEBitmaps", "IconizeCloser"],
+                    
+                    ImageSizeCache->{
+                    11., {0.878509521484375, 10.121490478515625`}}], False->
+                    
+                    DynamicBox[FEPrivate`FrontEndResource[
+                    "FEBitmaps", "IconizeOpener"],
+                    
+                    ImageSizeCache->{
+                    11., {0.878509521484375, 10.121490478515625`}}]},
+                    Appearance->None,
+                    BaselinePosition->Baseline,
+                    ContentPadding->False,
+                    FrameMargins->0],
+                    Alignment->Left,
+                    BaselinePosition->Baseline,
+                    FrameMargins->{{1, 1}, {0, 0}}],
+                   Frame->{{
+                    RGBColor[
+                    0.8313725490196079, 0.8470588235294118, 
+                    0.8509803921568627, 0.5], False}, {False, False}}]}
+                },
+                BaselinePosition->{1, 1},
+                
+                GridBoxAlignment->{
+                 "Columns" -> {{Left}}, "Rows" -> {{Baseline}}},
+                
+                GridBoxItemSize->{
+                 "Columns" -> {{Automatic}}, "Rows" -> {{Automatic}}},
+                GridBoxSpacings->{"Columns" -> {{0}}, "Rows" -> {{0}}}], True->
+               GridBox[{
+                 {GridBox[{
+                    {
+                    PaneBox[GridBox[{
+                    {
+                    StyleBox[
+                    StyleBox[
+                    AdjustmentBox["\<\"[\[FilledSmallSquare]]\"\>",
+                    BoxBaselineShift->-0.25,
+                    BoxMargins->{{0, 0}, {-1, -1}}], "ResourceFunctionIcon",
+                    
+                    FontColor->RGBColor[
+                    0.8745098039215686, 0.2784313725490196, 
+                    0.03137254901960784]],
+                    ShowStringCharacters->False,
+                    FontFamily->"Source Sans Pro Black",
+                    FontSize->0.6538461538461539 Inherited,
+                    FontWeight->"Heavy",
+                    PrivateFontOptions->{"OperatorSubstitution"->False}], 
+                    StyleBox[
+                    RowBox[{
+                    StyleBox["HexToColor", "ResourceFunctionLabel"], " "}],
+                    ShowAutoStyles->False,
+                    ShowStringCharacters->False,
+                    FontSize->Rational[12, 13] Inherited,
+                    FontColor->GrayLevel[0.1]]}
+                    },
+                    GridBoxSpacings->{"Columns" -> {{0.25}}}],
+                    Alignment->Left,
+                    
+                    BaseStyle->{
+                    LineSpacing -> {0, 0}, LineBreakWithin -> False},
+                    BaselinePosition->Baseline,
+                    FrameMargins->{{3, 0}, {0, 0}}], 
+                    ItemBox[
+                    PaneBox[
+                    TogglerBox[Dynamic[Typeset`open], {True->
+                    
+                    DynamicBox[FEPrivate`FrontEndResource[
+                    "FEBitmaps", "IconizeCloser"]], False->
+                    
+                    DynamicBox[FEPrivate`FrontEndResource[
+                    "FEBitmaps", "IconizeOpener"]]},
+                    Appearance->None,
+                    BaselinePosition->Baseline,
+                    ContentPadding->False,
+                    FrameMargins->0],
+                    Alignment->Left,
+                    BaselinePosition->Baseline,
+                    FrameMargins->{{1, 1}, {0, 0}}],
+                    Frame->{{
+                    RGBColor[
+                    0.8313725490196079, 0.8470588235294118, 
+                    0.8509803921568627, 0.5], False}, {False, False}}]}
+                   },
+                   BaselinePosition->{1, 1},
+                   
+                   GridBoxAlignment->{
+                    "Columns" -> {{Left}}, "Rows" -> {{Baseline}}},
+                   
+                   GridBoxItemSize->{
+                    "Columns" -> {{Automatic}}, "Rows" -> {{Automatic}}},
+                   GridBoxSpacings->{"Columns" -> {{0}}, "Rows" -> {{0}}}]},
+                 {
+                  StyleBox[
+                   PaneBox[GridBox[{
+                    {
+                    RowBox[{
+                    TagBox["\<\"Version (latest): \"\>",
+                    "IconizedLabel"], " ", 
+                    TagBox["\<\"1.0.0\"\>",
+                    "IconizedItem"]}]},
+                    {
+                    TagBox[
+                    
+                    TemplateBox[{
+                    "\"Documentation \[RightGuillemet]\"", 
+                    "https://resources.wolframcloud.com/FunctionRepository/\
+resources/HexToColor"},
+                    "HyperlinkURL"],
+                    "IconizedItem"]}
+                    },
+                    DefaultBaseStyle->"Column",
+                    GridBoxAlignment->{"Columns" -> {{Left}}},
+                    
+                    GridBoxItemSize->{
+                    "Columns" -> {{Automatic}}, "Rows" -> {{Automatic}}}],
+                    Alignment->Left,
+                    BaselinePosition->Baseline,
+                    FrameMargins->{{5, 4}, {0, 4}}], "DialogStyle",
+                   FontFamily->"Roboto",
+                   FontSize->11]}
+                },
+                BaselinePosition->{1, 1},
+                
+                GridBoxAlignment->{
+                 "Columns" -> {{Left}}, "Rows" -> {{Baseline}}},
+                GridBoxDividers->{"Columns" -> {{None}}, "Rows" -> {False, {
+                    GrayLevel[0.8]}, False}},
+                
+                GridBoxItemSize->{
+                 "Columns" -> {{Automatic}}, "Rows" -> {{Automatic}}}]}, 
+               Dynamic[Typeset`open],
+               BaselinePosition->Baseline,
+               ImageSize->Automatic],
+              
+              Background->RGBColor[
+               0.9686274509803922, 0.9764705882352941, 0.984313725490196],
+              BaselinePosition->Baseline,
+              DefaultBaseStyle->{},
+              FrameMargins->{{0, 0}, {1, 0}},
+              FrameStyle->RGBColor[
+               0.8313725490196079, 0.8470588235294118, 0.8509803921568627],
+              RoundingRadius->4]],
+            {"FunctionResourceBox", 
+             RGBColor[
+             0.8745098039215686, 0.2784313725490196, 0.03137254901960784], 
+             "HexToColor"},
+            TagBoxNote->"FunctionResourceBox"],
+           ResourceFunction["HexToColor"],
+           BoxID -> "HexToColor",
+           Selectable->False], "/@", 
+          RowBox[{"{", "\"\<#00BFFF\>\"", "}"}]}], ",", 
+         RowBox[{"Opacity", "[", "0.3", "]"}], ",", 
+         RowBox[{"Lighting", "->", 
+          RowBox[{"{", 
+           RowBox[{"{", 
+            RowBox[{"\"\<Ambient\>\"", ",", " ", "LightBlue"}], "}"}], 
+           "}"}]}]}], "]"}], "}"}]}], ",", 
+     RowBox[{"BoxRatios", "->", 
+      RowBox[{"{", 
+       RowBox[{"1", ",", "1", ",", "1"}], "}"}]}], ",", 
+     RowBox[{"LabelStyle", "->", 
+      RowBox[{"Directive", "[", 
+       RowBox[{"Black", ",", " ", "14"}], "]"}]}], ",", 
+     RowBox[{"AxesLabel", "->", 
+      RowBox[{"{", 
+       RowBox[{"\"\<[\!\(\*SubscriptBox[\(M\), \(1\)]\)]\>\"", 
+        ",", "\"\<[\!\(\*SubscriptBox[\(M\), \(2\)]\)]\>\"", 
+        ",", "\"\<X\>\""}], "}"}]}], ",", 
+     RowBox[{"PlotPoints", "\[Rule]", "50"}], ",", 
+     RowBox[{"Boxed", "\[Rule]", "False"}]}], "]"}]}], ";"}], "\[IndentingNewLine]", 
+ RowBox[{
+  RowBox[{"M2constraint", "=", 
+   RowBox[{"ContourPlot3D", "[", 
+    RowBox[{
+     RowBox[{"s6", "==", "0"}], ",", 
+     RowBox[{"{", 
+      RowBox[{"M1", ",", "0", ",", "15"}], "}"}], ",", 
+     RowBox[{"{", 
+      RowBox[{"M2", ",", "0", ",", "15"}], "}"}], ",", 
+     RowBox[{"{", 
+      RowBox[{"X", ",", 
+       RowBox[{"-", "20"}], ",", "20"}], "}"}], ",", 
+     RowBox[{"MeshStyle", "->", "None"}], ",", 
+     RowBox[{"ContourStyle", "\[Rule]", 
+      RowBox[{"{", 
+       RowBox[{"Directive", "[", 
+        RowBox[{
+         RowBox[{
+          InterpretationBox[
+           TagBox[
+            DynamicModuleBox[{Typeset`open = False}, 
+             FrameBox[
+              PaneSelectorBox[{False->GridBox[{
+                 {
+                  PaneBox[GridBox[{
+                    {
+                    StyleBox[
+                    StyleBox[
+                    AdjustmentBox["\<\"[\[FilledSmallSquare]]\"\>",
+                    BoxBaselineShift->-0.25,
+                    BoxMargins->{{0, 0}, {-1, -1}}], "ResourceFunctionIcon",
+                    
+                    FontColor->RGBColor[
+                    0.8745098039215686, 0.2784313725490196, 
+                    0.03137254901960784]],
+                    ShowStringCharacters->False,
+                    FontFamily->"Source Sans Pro Black",
+                    FontSize->0.6538461538461539 Inherited,
+                    FontWeight->"Heavy",
+                    PrivateFontOptions->{"OperatorSubstitution"->False}], 
+                    StyleBox[
+                    RowBox[{
+                    StyleBox["HexToColor", "ResourceFunctionLabel"], " "}],
+                    ShowAutoStyles->False,
+                    ShowStringCharacters->False,
+                    FontSize->Rational[12, 13] Inherited,
+                    FontColor->GrayLevel[0.1]]}
+                    },
+                    GridBoxSpacings->{"Columns" -> {{0.25}}}],
+                   Alignment->Left,
+                   
+                   BaseStyle->{
+                    LineSpacing -> {0, 0}, LineBreakWithin -> False},
+                   BaselinePosition->Baseline,
+                   FrameMargins->{{3, 0}, {0, 0}}], 
+                  ItemBox[
+                   PaneBox[
+                    TogglerBox[Dynamic[Typeset`open], {True->
+                    
+                    DynamicBox[FEPrivate`FrontEndResource[
+                    "FEBitmaps", "IconizeCloser"],
+                    
+                    ImageSizeCache->{
+                    11., {0.878509521484375, 10.121490478515625`}}], False->
+                    
+                    DynamicBox[FEPrivate`FrontEndResource[
+                    "FEBitmaps", "IconizeOpener"],
+                    ImageSizeCache->{
+                    11., {0.878509521484375, 10.121490478515625`}}]},
+                    Appearance->None,
+                    BaselinePosition->Baseline,
+                    ContentPadding->False,
+                    FrameMargins->0],
+                    Alignment->Left,
+                    BaselinePosition->Baseline,
+                    FrameMargins->{{1, 1}, {0, 0}}],
+                   Frame->{{
+                    RGBColor[
+                    0.8313725490196079, 0.8470588235294118, 
+                    0.8509803921568627, 0.5], False}, {False, False}}]}
+                },
+                BaselinePosition->{1, 1},
+                
+                GridBoxAlignment->{
+                 "Columns" -> {{Left}}, "Rows" -> {{Baseline}}},
+                
+                GridBoxItemSize->{
+                 "Columns" -> {{Automatic}}, "Rows" -> {{Automatic}}},
+                GridBoxSpacings->{"Columns" -> {{0}}, "Rows" -> {{0}}}], True->
+               GridBox[{
+                 {GridBox[{
+                    {
+                    PaneBox[GridBox[{
+                    {
+                    StyleBox[
+                    StyleBox[
+                    AdjustmentBox["\<\"[\[FilledSmallSquare]]\"\>",
+                    BoxBaselineShift->-0.25,
+                    BoxMargins->{{0, 0}, {-1, -1}}], "ResourceFunctionIcon",
+                    
+                    FontColor->RGBColor[
+                    0.8745098039215686, 0.2784313725490196, 
+                    0.03137254901960784]],
+                    ShowStringCharacters->False,
+                    FontFamily->"Source Sans Pro Black",
+                    FontSize->0.6538461538461539 Inherited,
+                    FontWeight->"Heavy",
+                    PrivateFontOptions->{"OperatorSubstitution"->False}], 
+                    StyleBox[
+                    RowBox[{
+                    StyleBox["HexToColor", "ResourceFunctionLabel"], " "}],
+                    ShowAutoStyles->False,
+                    ShowStringCharacters->False,
+                    FontSize->Rational[12, 13] Inherited,
+                    FontColor->GrayLevel[0.1]]}
+                    },
+                    GridBoxSpacings->{"Columns" -> {{0.25}}}],
+                    Alignment->Left,
+                    
+                    BaseStyle->{
+                    LineSpacing -> {0, 0}, LineBreakWithin -> False},
+                    BaselinePosition->Baseline,
+                    FrameMargins->{{3, 0}, {0, 0}}], 
+                    ItemBox[
+                    PaneBox[
+                    TogglerBox[Dynamic[Typeset`open], {True->
+                    
+                    DynamicBox[FEPrivate`FrontEndResource[
+                    "FEBitmaps", "IconizeCloser"]], False->
+                    
+                    DynamicBox[FEPrivate`FrontEndResource[
+                    "FEBitmaps", "IconizeOpener"]]},
+                    Appearance->None,
+                    BaselinePosition->Baseline,
+                    ContentPadding->False,
+                    FrameMargins->0],
+                    Alignment->Left,
+                    BaselinePosition->Baseline,
+                    FrameMargins->{{1, 1}, {0, 0}}],
+                    Frame->{{
+                    RGBColor[
+                    0.8313725490196079, 0.8470588235294118, 
+                    0.8509803921568627, 0.5], False}, {False, False}}]}
+                   },
+                   BaselinePosition->{1, 1},
+                   
+                   GridBoxAlignment->{
+                    "Columns" -> {{Left}}, "Rows" -> {{Baseline}}},
+                   
+                   GridBoxItemSize->{
+                    "Columns" -> {{Automatic}}, "Rows" -> {{Automatic}}},
+                   GridBoxSpacings->{"Columns" -> {{0}}, "Rows" -> {{0}}}]},
+                 {
+                  StyleBox[
+                   PaneBox[GridBox[{
+                    {
+                    RowBox[{
+                    TagBox["\<\"Version (latest): \"\>",
+                    "IconizedLabel"], " ", 
+                    TagBox["\<\"1.0.0\"\>",
+                    "IconizedItem"]}]},
+                    {
+                    TagBox[
+                    
+                    TemplateBox[{
+                    "\"Documentation \[RightGuillemet]\"", 
+                    "https://resources.wolframcloud.com/FunctionRepository/\
+resources/HexToColor"},
+                    "HyperlinkURL"],
+                    "IconizedItem"]}
+                    },
+                    DefaultBaseStyle->"Column",
+                    GridBoxAlignment->{"Columns" -> {{Left}}},
+                    
+                    GridBoxItemSize->{
+                    "Columns" -> {{Automatic}}, "Rows" -> {{Automatic}}}],
+                    Alignment->Left,
+                    BaselinePosition->Baseline,
+                    FrameMargins->{{5, 4}, {0, 4}}], "DialogStyle",
+                   FontFamily->"Roboto",
+                   FontSize->11]}
+                },
+                BaselinePosition->{1, 1},
+                
+                GridBoxAlignment->{
+                 "Columns" -> {{Left}}, "Rows" -> {{Baseline}}},
+                GridBoxDividers->{"Columns" -> {{None}}, "Rows" -> {False, {
+                    GrayLevel[0.8]}, False}},
+                
+                GridBoxItemSize->{
+                 "Columns" -> {{Automatic}}, "Rows" -> {{Automatic}}}]}, 
+               Dynamic[Typeset`open],
+               BaselinePosition->Baseline,
+               ImageSize->Automatic],
+              
+              Background->RGBColor[
+               0.9686274509803922, 0.9764705882352941, 0.984313725490196],
+              BaselinePosition->Baseline,
+              DefaultBaseStyle->{},
+              FrameMargins->{{0, 0}, {1, 0}},
+              
+              FrameStyle->RGBColor[
+               0.8313725490196079, 0.8470588235294118, 0.8509803921568627],
+              RoundingRadius->4]],
+            {"FunctionResourceBox", 
+             RGBColor[
+             0.8745098039215686, 0.2784313725490196, 0.03137254901960784], 
+             "HexToColor"},
+            TagBoxNote->"FunctionResourceBox"],
+           ResourceFunction["HexToColor"],
+           BoxID -> "HexToColor",
+           Selectable->False], "/@", 
+          RowBox[{"{", "\"\<#00BFFF\>\"", "}"}]}], ",", 
+         RowBox[{"Opacity", "[", "0.3", "]"}], ",", 
+         RowBox[{"Lighting", "->", 
+          RowBox[{"{", 
+           RowBox[{"{", 
+            RowBox[{"\"\<Ambient\>\"", ",", " ", "LightBlue"}], "}"}], 
+           "}"}]}]}], "]"}], "}"}]}], ",", 
+     RowBox[{"BoxRatios", "->", 
+      RowBox[{"{", 
+       RowBox[{"1", ",", "1", ",", "1"}], "}"}]}], ",", 
+     RowBox[{"LabelStyle", "->", 
+      RowBox[{"Directive", "[", 
+       RowBox[{"Black", ",", " ", "14"}], "]"}]}], ",", 
+     RowBox[{"AxesLabel", "->", 
+      RowBox[{"{", 
+       RowBox[{"\"\<[\!\(\*SubscriptBox[\(M\), \(1\)]\)]\>\"", 
+        ",", "\"\<[\!\(\*SubscriptBox[\(M\), \(2\)]\)]\>\"", 
+        ",", "\"\<X\>\""}], "}"}]}], ",", 
+     RowBox[{"PlotPoints", "\[Rule]", "50"}], ",", 
+     RowBox[{"Boxed", "\[Rule]", "False"}]}], "]"}]}], ";"}]}], "Input",
+ CellChangeTimes->{{3.9791232063351655`*^9, 3.979123229037848*^9}, {
+  3.9791232653308697`*^9, 3.9791232981234984`*^9}, {3.979318156705076*^9, 
+  3.979318159625643*^9}},
+ CellLabel->"In[5]:=",ExpressionUUID->"9951d01a-24a7-42b6-83c3-ab317591dd64"],
+
+Cell[BoxData[
+ RowBox[{"Show", "[", 
+  RowBox[{"M1constraint", ",", "M2constraint", ",", 
+   RowBox[{"LabelStyle", "->", 
+    RowBox[{"Directive", "[", 
+     RowBox[{"Black", ",", " ", "14"}], "]"}]}], ",", 
+   RowBox[{"ImagePadding", "->", "53"}], ",", 
+   RowBox[{"ViewAngle", "\[Rule]", 
+    RowBox[{"Hold", "[", 
+     RowBox[{"NCache", "[", 
+      RowBox[{"Automatic", ",", "0.38691316432540873`"}], "]"}], "]"}]}], ",", 
+   RowBox[{"ViewCenter", "\[Rule]", 
+    RowBox[{"{", 
+     RowBox[{
+      RowBox[{"{", 
+       RowBox[{"0.5`", ",", "0.5`", ",", "0.5`"}], "}"}], ",", 
+      RowBox[{"{", 
+       RowBox[{"0.5`", ",", "0.5`"}], "}"}]}], "}"}]}], ",", 
+   RowBox[{"ViewMatrix", "\[Rule]", 
+    RowBox[{"{", 
+     RowBox[{
+      RowBox[{"{", 
+       RowBox[{
+        RowBox[{"{", 
+         RowBox[{"0.058376192372723894`", ",", "0.0020023869517118704`", ",", 
+          RowBox[{"-", "0.009809032424748503`"}], ",", 
+          RowBox[{"-", "0.4528393449332682`"}]}], "}"}], ",", 
+        RowBox[{"{", 
+         RowBox[{
+          RowBox[{"-", "0.008869193930963484`"}], ",", 
+          "0.061562185436590706`", ",", 
+          RowBox[{"-", "0.005655352151905552`"}], ",", 
+          RowBox[{"-", "0.3951974362922044`"}]}], "}"}], ",", 
+        RowBox[{"{", 
+         RowBox[{
+          RowBox[{"-", "0.024689219572066125`"}], ",", 
+          RowBox[{"-", "0.017380672333555836`"}], ",", 
+          RowBox[{"-", "0.02116128244998799`"}], ",", "3.699309052429891`"}], 
+         "}"}], ",", 
+        RowBox[{"{", 
+         RowBox[{"0.`", ",", "0.`", ",", "0.`", ",", "1.`"}], "}"}]}], "}"}], 
+      ",", 
+      RowBox[{"{", 
+       RowBox[{
+        RowBox[{"{", 
+         RowBox[{"2.552235757505425`", ",", "0.`", ",", "0.5`", ",", "0.`"}], 
+         "}"}], ",", 
+        RowBox[{"{", 
+         RowBox[{"0.`", ",", "2.552235757505425`", ",", "0.5`", ",", "0.`"}], 
+         "}"}], ",", 
+        RowBox[{"{", 
+         RowBox[{"0.`", ",", "0.`", ",", "2.698601813655187`", ",", 
+          RowBox[{"-", "7.0548299963365375`"}]}], "}"}], ",", 
+        RowBox[{"{", 
+         RowBox[{"0.`", ",", "0.`", ",", "1.`", ",", "0.`"}], "}"}]}], 
+       "}"}]}], "}"}]}], ",", 
+   RowBox[{"ViewPoint", "\[Rule]", 
+    RowBox[{"{", 
+     RowBox[{
+     "1.3053594917287663`", ",", "0.9189446242725453`", ",", 
+      "2.983551134952141`"}], "}"}]}], ",", 
+   RowBox[{"ViewProjection", "\[Rule]", "\"\<\\\"Perspective\\\"\>\""}], ",", 
+   RowBox[{"ViewRange", "\[Rule]", 
+    RowBox[{"Hold", "[", 
+     RowBox[{"NCache", "[", 
+      RowBox[{"All", ",", 
+       RowBox[{"{", 
+        RowBox[{"104.22467040841356`", ",", "149.36003638122529`"}], "}"}]}], 
+      "]"}], "]"}]}], ",", 
+   RowBox[{"ViewVector", "\[Rule]", 
+    RowBox[{"{", 
+     RowBox[{
+      RowBox[{"{", 
+       RowBox[{
+       "27.896242058261972`", ",", "21.858509754258524`", ",", 
+        "124.31463062300587`"}], "}"}], ",", 
+      RowBox[{"{", 
+       RowBox[{"7.5`", ",", "7.5`", ",", "0.`"}], "}"}]}], "}"}]}], ",", 
+   RowBox[{"ViewVertical", "\[Rule]", 
+    RowBox[{"{", 
+     RowBox[{
+     "0.11622641109095841`", ",", "0.9364209479262944`", ",", 
+      "0.3310698259427096`"}], "}"}]}]}], "]"}]], "Input",
+ CellChangeTimes->{{3.979199327662519*^9, 3.979199359163094*^9}, {
+   3.979199411888896*^9, 3.9791994295032682`*^9}, {3.979234353582871*^9, 
+   3.979234354897935*^9}, 3.979302083418435*^9},
+ CellLabel->"In[7]:=",ExpressionUUID->"0b86ec75-a47e-4a66-898e-c4f5dbca1c5b"],
+
+Cell[BoxData[
+ RowBox[{
+  RowBox[{"OrderingMan", "=", 
+   RowBox[{"Show", "[", 
+    RowBox[{
+     RowBox[{
+     "Import", "[", "\"\</Users/rdbeer/Desktop/Connor Figure/FullPlot.mx\>\"",
+       "]"}], ",", 
+     RowBox[{"AxesLabel", "->", 
+      RowBox[{"{", 
+       RowBox[{"\"\<[\!\(\*SubscriptBox[\(M\), \(1\)]\)]\>\"", 
+        ",", "\"\<[\!\(\*SubscriptBox[\(M\), \(2\)]\)]\>\"", 
+        ",", "\"\<X\>\""}], "}"}]}], ",", 
+     RowBox[{"Boxed", "->", "False"}], ",", 
+     RowBox[{"LabelStyle", "->", 
+      RowBox[{"Directive", "[", 
+       RowBox[{"Black", ",", " ", "14"}], "]"}]}], ",", 
+     RowBox[{"ImagePadding", "->", "53"}], ",", 
+     RowBox[{"PlotRange", "\[Rule]", 
+      RowBox[{"{", 
+       RowBox[{
+        RowBox[{"{", 
+         RowBox[{"0", ",", "15"}], "}"}], ",", 
+        RowBox[{"{", 
+         RowBox[{"0", ",", "15"}], "}"}], ",", 
+        RowBox[{"{", 
+         RowBox[{
+          RowBox[{"-", "20.`"}], ",", "20.`"}], "}"}]}], "}"}]}], ",", 
+     RowBox[{"PlotRangePadding", "\[Rule]", 
+      RowBox[{"{", 
+       RowBox[{
+        RowBox[{"{", 
+         RowBox[{"0.3333333333333333`", ",", "0.3333333333333339`"}], "}"}], ",", 
+        RowBox[{"{", 
+         RowBox[{"0.3333333333333333`", ",", "0.3333333333333339`"}], "}"}], ",", 
+        RowBox[{"{", 
+         RowBox[{"0.8333333333333321`", ",", "0.8333333333333321`"}], "}"}]}],
+        "}"}]}], ",", "\[IndentingNewLine]", 
+     RowBox[{"ViewAngle", "\[Rule]", 
+      RowBox[{"Hold", "[", 
+       RowBox[{"NCache", "[", 
+        RowBox[{"Automatic", ",", "0.39580598753323554`"}], "]"}], "]"}]}], ",", 
+     RowBox[{"ViewCenter", "\[Rule]", 
+      RowBox[{"{", 
+       RowBox[{
+        RowBox[{"{", 
+         RowBox[{"0.5`", ",", "0.5`", ",", "0.5`"}], "}"}], ",", 
+        RowBox[{"{", 
+         RowBox[{"0.5`", ",", "0.5`"}], "}"}]}], "}"}]}], ",", 
+     RowBox[{"ViewMatrix", "\[Rule]", 
+      RowBox[{"{", 
+       RowBox[{
+        RowBox[{"{", 
+         RowBox[{
+          RowBox[{"{", 
+           RowBox[{"0.039301095409643425`", ",", 
+            RowBox[{"-", "0.00021965188568734775`"}], ",", 
+            "0.015467060894385206`", ",", 
+            RowBox[{"-", "0.3910098424571804`"}]}], "}"}], ",", 
+          RowBox[{"{", 
+           RowBox[{"0.006708774459476178`", ",", "0.04889490221753824`", ",", 
+            RowBox[{"-", "0.004083992916775405`"}], ",", 
+            RowBox[{"-", "0.5563147851535291`"}]}], "}"}], ",", 
+          RowBox[{"{", 
+           RowBox[{"0.030214534931134823`", ",", 
+            RowBox[{"-", "0.010570816734636494`"}], ",", 
+            RowBox[{"-", "0.019211741960194765`"}], ",", 
+            "3.1501047055803353`"}], "}"}], ",", 
+          RowBox[{"{", 
+           RowBox[{"0.`", ",", "0.`", ",", "0.`", ",", "1.`"}], "}"}]}], 
+         "}"}], ",", 
+        RowBox[{"{", 
+         RowBox[{
+          RowBox[{"{", 
+           RowBox[{
+           "2.4934200529591584`", ",", "0.`", ",", "0.5`", ",", "0.`"}], 
+           "}"}], ",", 
+          RowBox[{"{", 
+           RowBox[{
+           "0.`", ",", "2.4934200529591584`", ",", "0.5`", ",", "0.`"}], 
+           "}"}], ",", 
+          RowBox[{"{", 
+           RowBox[{"0.`", ",", "0.`", ",", "2.6130861923412114`", ",", 
+            RowBox[{"-", "6.675796784460311`"}]}], "}"}], ",", 
+          RowBox[{"{", 
+           RowBox[{"0.`", ",", "0.`", ",", "1.`", ",", "0.`"}], "}"}]}], 
+         "}"}]}], "}"}]}], ",", 
+     RowBox[{"ViewPoint", "\[Rule]", 
+      RowBox[{"{", 
+       RowBox[{
+        RowBox[{"-", "2.0213323160319527`"}], ",", "0.7071806175826378`", ",",
+         "2.5717914461091778`"}], "}"}]}], ",", 
+     RowBox[{"ViewProjection", "\[Rule]", "\"\<\\\"Perspective\\\"\>\""}], ",", 
+     RowBox[{"ViewRange", "\[Rule]", 
+      RowBox[{"Hold", "[", 
+       RowBox[{"NCache", "[", 
+        RowBox[{"All", ",", 
+         RowBox[{"{", 
+          RowBox[{"88.06533319925981`", ",", "134.78079841466092`"}], "}"}]}],
+         "]"}], "]"}]}], ",", 
+     RowBox[{"ViewVector", "\[Rule]", 
+      RowBox[{"{", 
+       RowBox[{
+        RowBox[{"{", 
+         RowBox[{
+          RowBox[{"-", "30.401432997478732`"}], ",", "24.14154054547693`", ",",
+           "102.8716578443671`"}], "}"}], ",", 
+        RowBox[{"{", 
+         RowBox[{
+         "10.004999999999999`", ",", "10.004999999999999`", ",", "0.`"}], 
+         "}"}]}], "}"}]}], ",", 
+     RowBox[{"ViewVertical", "\[Rule]", 
+      RowBox[{"{", 
+       RowBox[{
+        RowBox[{"-", "0.2534262655282354`"}], ",", "0.9099529591618106`", ",",
+         "0.3282693102516235`"}], "}"}]}]}], "]"}]}], ";"}]], "Input",
+ CellChangeTimes->{{3.979234102191003*^9, 3.979234121030553*^9}, {
+   3.9792343723049994`*^9, 3.979234372675716*^9}, {3.979234518498461*^9, 
+   3.979234548629528*^9}, {3.979236425559331*^9, 3.979236428584147*^9}, {
+   3.979239581152185*^9, 3.9792395832311172`*^9}, {3.979241589892479*^9, 
+   3.9792415921675262`*^9}, {3.979247056779088*^9, 3.979247058950742*^9}, {
+   3.979302107009529*^9, 3.979302108526668*^9}, {3.979318200236676*^9, 
+   3.979318203564178*^9}, {3.9793184318767567`*^9, 3.9793184332359877`*^9}, 
+   3.979320772851285*^9, {3.979323444169488*^9, 3.979323447097375*^9}, 
+   3.979323531220414*^9, {3.9793739194042463`*^9, 3.979373932982263*^9}, {
+   3.979376959757484*^9, 3.9793769631153107`*^9}},
+ CellLabel->"In[10]:=",ExpressionUUID->"d19816dc-4ab9-4a2a-b568-eb75b2701329"],
+
+Cell[CellGroupData[{
+
+Cell[BoxData[
+ RowBox[{"Export", "[", 
+  RowBox[{"\"\</Users/rdbeer/Desktop/Plot1.tif\>\"", ",", 
+   RowBox[{"Show", "[", 
+    RowBox[{"OrderingMan", ",", "M1constraint", ",", "M2constraint", ",", 
+     RowBox[{"Boxed", "->", "False"}]}], "]"}], ",", 
+   RowBox[{"ImageSize", "->", "Automatic"}], ",", 
+   RowBox[{"ImageResolution", "->", "600"}]}], "]"}]], "Input",
+ CellChangeTimes->{{3.979199511703414*^9, 3.979199524272009*^9}, {
+   3.979199563834568*^9, 3.979199599785286*^9}, {3.979201191067836*^9, 
+   3.9792012044786253`*^9}, {3.979234135965851*^9, 3.979234158031623*^9}, {
+   3.9792346802985697`*^9, 3.979234702756484*^9}, {3.979318507561734*^9, 
+   3.9793185125142183`*^9}, {3.979319440397088*^9, 3.9793194471878557`*^9}, 
+   3.979323535551509*^9, {3.9793768925908422`*^9, 3.979376895776153*^9}, 
+   3.979376999581406*^9},
+ CellLabel->"In[9]:=",ExpressionUUID->"a105b56a-32e2-45bd-b154-5ed6af1fce4f"],
+
+Cell[BoxData["\<\"/Users/rdbeer/Desktop/Plot1.tif\"\>"], "Output",
+ CellChangeTimes->{3.979235436022469*^9, 3.979238675780322*^9, 
+  3.979240320157239*^9, 3.979246954587831*^9, 3.979247778655657*^9, 
+  3.979302894981166*^9, 3.9793192567311087`*^9, 3.979320176821447*^9, 
+  3.979321537059882*^9, 3.979324254998253*^9, 3.979377715814068*^9, 
+  3.9888479136436033`*^9, 3.988892158573412*^9},
+ CellLabel->"Out[9]=",ExpressionUUID->"51b62171-6658-497f-8843-6fe8e4feeefa"]
+}, Open  ]]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell["All together ", "Section",
+ CellChangeTimes->{{3.97912029304912*^9, 
+  3.979120296253208*^9}},ExpressionUUID->"0a9accc3-c1cd-4de2-8798-\
+eb8ec9a91e63"],
+
+Cell["\<\
+If possible I would like to have a final figure of all the manifolds \
+together! \
+\>", "Text",
+ CellChangeTimes->{{3.9791203029991446`*^9, 
+  3.979120319865311*^9}},ExpressionUUID->"ec1e776d-ba05-4aa2-8507-\
+e0d0b4f0410b"],
+
+Cell[BoxData[
+ RowBox[{
+  RowBox[{"G", "=", 
+   RowBox[{"Show", "[", 
+    RowBox[{"currentdecomp", ",", "OrderingMan", ",", 
+     RowBox[{"LabelStyle", "->", 
+      RowBox[{"Directive", "[", 
+       RowBox[{"Black", ",", " ", "14"}], "]"}]}], ",", 
+     RowBox[{"ImagePadding", "->", "53"}], ",", "\[IndentingNewLine]", 
+     RowBox[{"ViewAngle", "\[Rule]", 
+      RowBox[{"Hold", "[", 
+       RowBox[{"NCache", "[", 
+        RowBox[{"Automatic", ",", "0.39580598753323554`"}], "]"}], "]"}]}], ",", 
+     RowBox[{"ViewCenter", "\[Rule]", 
+      RowBox[{"{", 
+       RowBox[{
+        RowBox[{"{", 
+         RowBox[{"0.5`", ",", "0.5`", ",", "0.5`"}], "}"}], ",", 
+        RowBox[{"{", 
+         RowBox[{"0.5`", ",", "0.5`"}], "}"}]}], "}"}]}], ",", 
+     RowBox[{"ViewMatrix", "\[Rule]", 
+      RowBox[{"{", 
+       RowBox[{
+        RowBox[{"{", 
+         RowBox[{
+          RowBox[{"{", 
+           RowBox[{"0.039301095409643425`", ",", 
+            RowBox[{"-", "0.00021965188568734775`"}], ",", 
+            "0.015467060894385206`", ",", 
+            RowBox[{"-", "0.3910098424571804`"}]}], "}"}], ",", 
+          RowBox[{"{", 
+           RowBox[{"0.006708774459476178`", ",", "0.04889490221753824`", ",", 
+            RowBox[{"-", "0.004083992916775405`"}], ",", 
+            RowBox[{"-", "0.5563147851535291`"}]}], "}"}], ",", 
+          RowBox[{"{", 
+           RowBox[{"0.030214534931134823`", ",", 
+            RowBox[{"-", "0.010570816734636494`"}], ",", 
+            RowBox[{"-", "0.019211741960194765`"}], ",", 
+            "3.1501047055803353`"}], "}"}], ",", 
+          RowBox[{"{", 
+           RowBox[{"0.`", ",", "0.`", ",", "0.`", ",", "1.`"}], "}"}]}], 
+         "}"}], ",", 
+        RowBox[{"{", 
+         RowBox[{
+          RowBox[{"{", 
+           RowBox[{
+           "2.4934200529591584`", ",", "0.`", ",", "0.5`", ",", "0.`"}], 
+           "}"}], ",", 
+          RowBox[{"{", 
+           RowBox[{
+           "0.`", ",", "2.4934200529591584`", ",", "0.5`", ",", "0.`"}], 
+           "}"}], ",", 
+          RowBox[{"{", 
+           RowBox[{"0.`", ",", "0.`", ",", "2.6130861923412114`", ",", 
+            RowBox[{"-", "6.675796784460311`"}]}], "}"}], ",", 
+          RowBox[{"{", 
+           RowBox[{"0.`", ",", "0.`", ",", "1.`", ",", "0.`"}], "}"}]}], 
+         "}"}]}], "}"}]}], ",", 
+     RowBox[{"ViewPoint", "\[Rule]", 
+      RowBox[{"{", 
+       RowBox[{
+        RowBox[{"-", "2.0213323160319527`"}], ",", "0.7071806175826378`", ",",
+         "2.5717914461091778`"}], "}"}]}], ",", 
+     RowBox[{"ViewProjection", "\[Rule]", "\"\<\\\"Perspective\\\"\>\""}], ",", 
+     RowBox[{"ViewRange", "\[Rule]", 
+      RowBox[{"Hold", "[", 
+       RowBox[{"NCache", "[", 
+        RowBox[{"All", ",", 
+         RowBox[{"{", 
+          RowBox[{"88.06533319925981`", ",", "134.78079841466092`"}], "}"}]}],
+         "]"}], "]"}]}], ",", 
+     RowBox[{"ViewVector", "\[Rule]", 
+      RowBox[{"{", 
+       RowBox[{
+        RowBox[{"{", 
+         RowBox[{
+          RowBox[{"-", "30.401432997478732`"}], ",", "24.14154054547693`", ",",
+           "102.8716578443671`"}], "}"}], ",", 
+        RowBox[{"{", 
+         RowBox[{
+         "10.004999999999999`", ",", "10.004999999999999`", ",", "0.`"}], 
+         "}"}]}], "}"}]}], ",", 
+     RowBox[{"ViewVertical", "\[Rule]", 
+      RowBox[{"{", 
+       RowBox[{
+        RowBox[{"-", "0.2534262655282354`"}], ",", "0.9099529591618106`", ",",
+         "0.3282693102516235`"}], "}"}]}]}], "]"}]}], ";"}]], "Input",
+ CellChangeTimes->{{3.9791204080742145`*^9, 3.9791204159467506`*^9}, {
+   3.9791228651538973`*^9, 3.979122866464522*^9}, {3.979201492459354*^9, 
+   3.9792015292887583`*^9}, {3.9792343792949333`*^9, 
+   3.9792343796042967`*^9}, {3.979303184674782*^9, 3.979303184955391*^9}, 
+   3.979303301830512*^9, {3.979304245294763*^9, 3.9793042494017067`*^9}, {
+   3.979309619728443*^9, 3.97930962462255*^9}, {3.9793183444519672`*^9, 
+   3.979318346849478*^9}, {3.979373858021559*^9, 3.979373862467737*^9}},
+ CellLabel->"In[11]:=",ExpressionUUID->"73642897-2ca5-4be2-bb8f-7d8b76112de6"],
+
+Cell[CellGroupData[{
+
+Cell[BoxData[
+ RowBox[{"Export", "[", 
+  RowBox[{"\"\</Users/rdbeer/Desktop/Plot2.tif\>\"", ",", "G", ",", 
+   RowBox[{"ImageSize", "->", "Automatic"}], ",", 
+   RowBox[{"ImageResolution", "->", "600"}]}], "]"}]], "Input",
+ CellChangeTimes->{{3.979199511703414*^9, 3.979199524272009*^9}, {
+   3.979199563834568*^9, 3.979199599785286*^9}, {3.979201191067836*^9, 
+   3.9792012044786253`*^9}, {3.979201536470306*^9, 3.9792015415987797`*^9}, 
+   3.979234178507779*^9},
+ CellLabel->"In[12]:=",ExpressionUUID->"4eb09731-5186-4b90-8acd-65985e461468"],
+
+Cell[BoxData["\<\"/Users/rdbeer/Desktop/Plot2.tif\"\>"], "Output",
+ CellChangeTimes->{3.979303209842304*^9, 3.9793033121382113`*^9, 
+  3.9793040946240597`*^9, 3.9793049966415854`*^9, 3.979309570852046*^9, 
+  3.979310376675373*^9, 3.979374742771552*^9, 3.988848682743424*^9, 
+  3.9888933064942293`*^9, 3.988894035184746*^9},
+ CellLabel->"Out[12]=",ExpressionUUID->"2e7cad4e-ad11-4e3d-b73e-ce322d8ab018"]
+}, Open  ]],
+
+Cell[BoxData[" "], "Input",
+ CellChangeTimes->{
+  3.979304094923771*^9},ExpressionUUID->"3f03b9fd-71b6-4208-826d-\
+4fbbc255bc9b"]
+}, Open  ]]
+}, Open  ]]
+},
+WindowSize->{1291, 1493},
+WindowMargins->{{Automatic, 1274}, {-1, Automatic}},
+LightDark->"Light",
+FrontEndVersion->"14.3 for Mac OS X ARM (64-bit) (July 8, 2025)",
+StyleDefinitions->"Default.nb",
+ExpressionUUID->"3294656e-c227-48e0-8b60-54f27f163290"
+]
+(* End of Notebook Content *)
+
+(* Internal cache information *)
+(*CellTagsOutline
+CellTagsIndex->{}
+*)
+(*CellTagsIndex
+CellTagsIndex->{}
+*)
+(*NotebookFileOutline
+Notebook[{
+Cell[CellGroupData[{
+Cell[422, 15, 178, 3, 96, "Title",ExpressionUUID->"270a4c9b-3f3d-4e46-8876-939c4719806a"],
+Cell[CellGroupData[{
+Cell[625, 22, 169, 3, 66, "Section",ExpressionUUID->"66e1cd32-d66e-40c6-a1da-3de22a03a838"],
+Cell[797, 27, 231, 5, 33, "Text",ExpressionUUID->"6f0e2854-f6f1-4641-9080-6190a42bbee8"],
+Cell[1031, 34, 511, 11, 29, "Input",ExpressionUUID->"4de25227-cfbe-4640-a2eb-9fbe906a8197"],
+Cell[1545, 47, 3605, 88, 213, "Input",ExpressionUUID->"25a6718c-303e-4463-bfb5-ee26d2d51a7b"]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[5187, 140, 163, 3, 66, "Section",ExpressionUUID->"505bac76-530a-462c-941e-09b5b85e1fd9"],
+Cell[5353, 145, 427, 8, 33, "Text",ExpressionUUID->"c85942a0-5672-4d29-bbf9-432e0af19a28"],
+Cell[5783, 155, 1918, 56, 149, "Input",ExpressionUUID->"80af12c1-bb27-42c8-bfb8-def8471c23ef"],
+Cell[7704, 213, 2416, 63, 70, "Input",ExpressionUUID->"eb63be7c-4463-4096-b9ce-13f50cb96d9b"],
+Cell[10123, 278, 1103, 29, 70, "Input",ExpressionUUID->"766d5bfc-3a7a-4099-a713-7130242cabba"],
+Cell[11229, 309, 3000, 80, 111, "Input",ExpressionUUID->"f5e291b1-1431-4d0f-a292-d5a1acaa76f5"],
+Cell[14232, 391, 641, 19, 29, "Input",ExpressionUUID->"462c46bd-5dc8-43d4-b230-b44bc9f5dfff"],
+Cell[14876, 412, 351, 8, 49, "Input",ExpressionUUID->"3dd10849-a6b8-4f2f-902a-a59db26b284a"],
+Cell[15230, 422, 19929, 468, 172, "Input",ExpressionUUID->"9951d01a-24a7-42b6-83c3-ab317591dd64"],
+Cell[35162, 892, 3438, 86, 213, "Input",ExpressionUUID->"0b86ec75-a47e-4a66-898e-c4f5dbca1c5b"],
+Cell[38603, 980, 5346, 126, 274, "Input",ExpressionUUID->"d19816dc-4ab9-4a2a-b568-eb75b2701329"],
+Cell[CellGroupData[{
+Cell[43974, 1110, 910, 15, 29, "Input",ExpressionUUID->"a105b56a-32e2-45bd-b154-5ed6af1fce4f"],
+Cell[44887, 1127, 466, 6, 33, "Output",ExpressionUUID->"51b62171-6658-497f-8843-6fe8e4feeefa"]
+}, Open  ]]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[45402, 1139, 157, 3, 66, "Section",ExpressionUUID->"0a9accc3-c1cd-4de2-8798-eb8ec9a91e63"],
+Cell[45562, 1144, 233, 6, 33, "Text",ExpressionUUID->"ec1e776d-ba05-4aa2-8507-e0d0b4f0410b"],
+Cell[45798, 1152, 4040, 94, 213, "Input",ExpressionUUID->"73642897-2ca5-4be2-bb8f-7d8b76112de6"],
+Cell[CellGroupData[{
+Cell[49863, 1250, 543, 9, 29, "Input",ExpressionUUID->"4eb09731-5186-4b90-8acd-65985e461468"],
+Cell[50409, 1261, 402, 5, 33, "Output",ExpressionUUID->"2e7cad4e-ad11-4e3d-b73e-ce322d8ab018"]
+}, Open  ]],
+Cell[50826, 1269, 129, 3, 29, "Input",ExpressionUUID->"3f03b9fd-71b6-4208-826d-4fbbc255bc9b"]
+}, Open  ]]
+}, Open  ]]
+}
+]
+*)
+

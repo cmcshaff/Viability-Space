@@ -10,6 +10,12 @@
 #   2 -> T'_2: dies via v2_alpha ([M2] drops to 0.1)
 #   3 -> T'_3: dies via v3_alpha ([M1] + [M2] reaches 20)
 #   4 -> A':   asymptotically viable
+
+    # Please note that each survival outcome is mapped to a distinct value to differentiate
+    # it from other survival outcomes. The actual value it is mapped to does not actually
+    # matter. Therefore, in the Mathematica notebooks these are sometimes remapped simply
+    # for the sake of shading regions in a way that makes them easier to distinguish. 
+
 #######################################################################################
 
 import numpy as np

@@ -36,7 +36,7 @@ M_LOW = 0.1
 M_SUM_HIGH = 20
 
 # Simulation settings
-T_FINAL = 200          # NOTE: documented sampler uses 800 (see explanation below)
+T_FINAL = 800          
 MAX_STEP = 0.1
 
 #######################################################################################
@@ -106,11 +106,14 @@ def survival_traj_indexed(params):
 # Main: single zoomed-in slice at X = 10
 
 def main():
-    resolution = 10
+    resolution = 400
     X_slice = 10.0
 
-    M1_grid = np.linspace(5.75, 5.76, resolution)
-    M2_grid = np.linspace(2.33, 2.34, resolution)
+    #M1_grid = np.linspace(5.75, 5.76, resolution)
+    #M2_grid = np.linspace(2.33, 2.34, resolution)
+
+    M1_grid = np.linspace(5.7, 6.3, resolution)
+    M2_grid = np.linspace(2.2, 2.8, resolution)
 
     input_args = [
         (i, j, M1_grid[i], M2_grid[j], X_slice)
@@ -130,7 +133,9 @@ def main():
     for i, j, val in results:
         survival[j, i] = val
 
-    np.savetxt("survival_X_10_zoom2.csv", survival, delimiter=",", fmt="%d")
+    #np.savetxt("survival_X_10_zoom2.csv", survival, delimiter=",", fmt="%d")
+    np.savetxt(r"C:\Research\Code\Viability-Space\Analyses - GitHub\BehavingCellAnalysis\Numerical Sweep\survival_X_10_zoom2_T800.csv",
+        survival, delimiter=",", fmt="%d")
     print("Simulation completed and results saved!")
 
 #######################################################################################

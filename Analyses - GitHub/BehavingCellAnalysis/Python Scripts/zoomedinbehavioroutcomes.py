@@ -115,8 +115,11 @@ def main():
     #M1_grid = np.linspace(5.7, 6.3, resolution)
     #M2_grid = np.linspace(2.2, 2.8, resolution)
 
-    M1_grid = np.linspace(5.86, 5.88, resolution)
-    M2_grid = np.linspace(2.32, 2.34, resolution)
+    #M1_grid = np.linspace(5.86, 5.88, resolution)
+    #M2_grid = np.linspace(2.32, 2.34, resolution)
+
+    M1_grid = np.linspace(5.4, 6.0, resolution)
+    M2_grid = np.linspace(1.9, 2.5, resolution)
 
     input_args = [
         (i, j, M1_grid[i], M2_grid[j], X_slice)
@@ -137,7 +140,7 @@ def main():
         survival[j, i] = val
 
     #np.savetxt("survival_X_10_zoom2.csv", survival, delimiter=",", fmt="%d")
-    np.savetxt(r"C:\Research\Code\Viability-Space\Analyses - GitHub\BehavingCellAnalysis\Numerical Sweep\survival_X_10_zoom3_T800.csv",
+    np.savetxt(r"C:\Research\Code\Viability-Space\Analyses - GitHub\BehavingCellAnalysis\Numerical Sweep\survival_X_10_zoom2v2_T800.csv",
         survival, delimiter=",", fmt="%d")
     print("Simulation completed and results saved!")
 
